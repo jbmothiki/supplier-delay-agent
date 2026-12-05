@@ -1,0 +1,35 @@
+[
+  {
+    "purchase_order_id": "PO-1001",
+    "original_delivery_date": "2026-12-10",
+    "materials": [
+      {
+        "material_id": "MAT-STEEL-01",
+        "quantity": {
+          "value": "500",
+          "unit": "kg"
+        }
+      },
+      {
+        "material_id": "MAT-RESIN-02",
+        "quantity": {
+          "value": "120",
+          "unit": "kg"
+        }
+      }
+    ]
+  },
+  {
+    "purchase_order_id": "PO-1002",
+    "original_delivery_date": "2026-12-15",
+    "materials": [
+      {
+        "material_id": "MAT-COPPER-03",
+        "quantity": {
+          "value": "80",
+          "unit": "kg"
+        }
+      }
+    ]
+  }
+]

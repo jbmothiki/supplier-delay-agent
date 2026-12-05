@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplier-delay-agent"
+version = "0.1.0"
+description = "Proof of concept for supplier delivery delay assessment"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0.0",
+    "langchain-openai>=0.3.0",
+    "pydantic>=2.7,<3",
+]
+
+[project.scripts]
+supplier-delay-agent = "supplier_delay_agent.__main__:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+eval = [
+    "deepeval>=3,<4",
+    "sentry-sdk<3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+supplier_delay_agent = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,6 @@
+Hello,
+
+Purchase order PO-1001 will now arrive on December 15, 2026 due to port congestion.
+
+Regards,
+Supplier

@@ -1,0 +1,35 @@
+[
+  {
+    "material_id": "MAT-STEEL-01",
+    "available": {
+      "value": "240",
+      "unit": "kg"
+    },
+    "daily_consumption": {
+      "value": "40",
+      "unit": "kg"
+    }
+  },
+  {
+    "material_id": "MAT-RESIN-02",
+    "available": {
+      "value": "90",
+      "unit": "kg"
+    },
+    "daily_consumption": {
+      "value": "15",
+      "unit": "kg"
+    }
+  },
+  {
+    "material_id": "MAT-COPPER-03",
+    "available": {
+      "value": "50",
+      "unit": "kg"
+    },
+    "daily_consumption": {
+      "value": "5",
+      "unit": "kg"
+    }
+  }
+]
